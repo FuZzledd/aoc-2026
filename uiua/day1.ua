@@ -1,8 +1,10 @@
 ┌─╴Day₁ ≁ Input Part₁ Part₂ Sample
   Input  ← ⋕⊜□ ⊸≠@\n &fras "../inputs/actual/day1.txt"
   Sample ← ⋕⊜□ ⊸≠@\n &fras "../inputs/samples/day1.txt"
-  Part₁  ← /×≡⊣ ↙3⊏⊸⍖⍉↻1⊟⊕⊃⊢ ⧻ ⊸⊛
-  Part₂  ← /×≡⊣ ↙3⍆⍉↻1⊟⊕⊃⊢ ⧻ ⊸⊛
+  # Output ? InputArray
+  Part₁ ← /×≡⊣ ↙3⊏⊸⍖⍉↻1⊟⊕⊃⊢ ⧻ ⊸⊛
+  # Output ? InputArray
+  Part₂ ← /×≡⊣ ↙3⍆⍉↻1⊟⊕⊃⊢ ⧻ ⊸⊛
 └─╴
 
 ┌─╴test
