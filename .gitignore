@@ -24,3 +24,5 @@ rustc-ice-*.txt
 #.idea/
 
 inputs/actual/*
+
+**/uiua-modules
